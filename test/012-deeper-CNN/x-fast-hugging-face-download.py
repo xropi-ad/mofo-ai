@@ -120,7 +120,7 @@ def train(model, tdl, vdl, opt):
 
 epoch, state, tacc, vacc = train(model, tdl, vdl, opt)
 print(f"epoch = {epoch} taccuracy = {tacc} vaccuracy = {vacc}")
-t.save(state, 'trained.pt')
+t.save(state, '+trained.pt')
 
 
 
